@@ -10,7 +10,7 @@ This project is an end-to-end data analysis of an e-commerce company's shipping 
 
 The final deliverable is an interactive dashboard that summarizes the key performance indicators and analytical insights.
 
-**[Click here to view the interactive dashboard on Tableau Public](https://public.tableau.com/authoring/Proyecto1_17609667420180/Hoja1/E-commerce%20Logistics%20Performance%20Dashboard#1))**
+**[Click here to view the interactive dashboard on Tableau Public](https://public.tableau.com/views/Proyecto1_17609667420180/Dashboard1?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))**
 
 ![Dashboard Screenshot](dashboard_screenshot.png)
 
